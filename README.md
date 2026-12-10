@@ -8,7 +8,7 @@ and officers fired, arrested, or convicted for misusing the system.
 
 To date, **312 municipalities** have deflocked. **291** of those (93%) have deflocked YTD and **312** of those (100%) have happened since the start of 2025. At least **24,283,196 (~24.28M) people** live in a deflocked municipality (based on the **311** of those matched to Census population data). 
 At least **31 civil lawsuits** have been filed alleging mistaken-identity stops or other civil-rights violations tied to Flock's ALPR network, **23** of them since the start of 2025. **6** have settled, totaling **$2,229,500 (~$2.23M)** in publicly reported, actually-paid settlements (amount confirmed for 5 of those 6). 
-Separately, at least **101 officers** have been fired, arrested, or convicted for misusing Flock or similar ALPR access (72 fired, 41 arrested, 1 convicted — some overlap, e.g. fired *and* arrested), including **16** in the last 90 days.
+Separately, at least **113 officers** have been fired, arrested, or convicted for misusing Flock or similar ALPR access (76 fired, 49 arrested, 1 convicted — some overlap, e.g. fired *and* arrested), including **22** in the last 90 days.
 
 | Metric | Count |
 |---|---|
@@ -23,10 +23,10 @@ Separately, at least **101 officers** have been fired, arrested, or convicted fo
 | ...since start of 2025 | 23 |
 | ...settled | 6 |
 | Total reported settlements paid | $2,229,500 (~$2.23M) |
-| Officers fired/arrested/convicted (total) | 101 |
-| ...in the last 90 days | 16 |
+| Officers fired/arrested/convicted (total) | 113 |
+| ...in the last 90 days | 22 |
 
-*Figures are computed directly from each tracker's published data file (links below) — news-sourced, not exhaustive court/police-record pulls; see each repo's `SCHEMA.md` for scope and caveats. Regenerated daily, last refreshed 2026-12-09.*
+*Figures are computed directly from each tracker's published data file (links below) — news-sourced, not exhaustive court/police-record pulls; see each repo's `SCHEMA.md` for scope and caveats. Regenerated daily, last refreshed 2026-12-10.*
 
 <!-- STATS:END -->
 
@@ -34,27 +34,27 @@ Separately, at least **101 officers** have been fired, arrested, or convicted fo
 
 <!-- MALFEASANCE:START -->
 
-**300 documented ALPR malfeasance incidents** in total (278 Flock, 22 other/unspecified vendor), sourced from the Institute for Justice's ALPR abuse database via [flock-officer-misuse](https://github.com/DeFlockBHM/flock-officer-misuse). An incident can carry more than one outcome (e.g. arrested *and* charged), so the rows below are independent counts, not a partition — they overlap with each other and won't sum to 300.
+**326 documented ALPR malfeasance incidents** in total (307 Flock, 19 other/unspecified vendor), sourced from the Institute for Justice's ALPR abuse database via [flock-officer-misuse](https://github.com/DeFlockBHM/flock-officer-misuse). An incident can carry more than one outcome (e.g. arrested *and* charged), so the rows below are independent counts, not a partition — they overlap with each other and won't sum to 326.
 
 | Outcome | Count |
 |---|---|
-| Fired | 72 |
-| Arrested | 41 |
-| Charged | 59 |
+| Fired | 76 |
+| Arrested | 49 |
+| Charged | 65 |
 | Pleaded guilty | 3 |
 | Convicted | 1 |
 | Sentenced | 1 |
-| Resigned | 42 |
-| Retired | 2 |
-| Suspended | 24 |
-| Administrative leave | 19 |
-| Demoted | 5 |
+| Resigned | 46 |
+| Retired | 3 |
+| Suspended | 25 |
+| Administrative leave | 17 |
+| Demoted | 6 |
 | Disciplined (reprimand/corrective action) | 1 |
 | Access revoked | 1 |
 | Under investigation | 12 |
-| No outcome reported | 83 |
+| No outcome reported | 88 |
 
-*Counts are independent per outcome (see note above); computed directly from flock-officer-misuse's published data file — see its `SCHEMA.md` for how outcomes are tagged and its scope/caveats. Regenerated daily, last refreshed 2026-12-09.*
+*Counts are independent per outcome (see note above); computed directly from flock-officer-misuse's published data file — see its `SCHEMA.md` for how outcomes are tagged and its scope/caveats. Regenerated daily, last refreshed 2026-12-10.*
 
 <!-- MALFEASANCE:END -->
 
