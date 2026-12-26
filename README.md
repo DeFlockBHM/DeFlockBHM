@@ -26,7 +26,7 @@ Separately, at least **113 officers** have been fired, arrested, or convicted fo
 | Officers fired/arrested/convicted (total) | 113 |
 | ...in the last 90 days | 18 |
 
-*Figures are computed directly from each tracker's published data file (links below) — news-sourced, not exhaustive court/police-record pulls; see each repo's `SCHEMA.md` for scope and caveats. Regenerated daily, last refreshed 2026-12-25.*
+*Figures are computed directly from each tracker's published data file (links below) — news-sourced, not exhaustive court/police-record pulls; see each repo's `SCHEMA.md` for scope and caveats. Regenerated daily, last refreshed 2026-12-26.*
 
 <!-- STATS:END -->
 
@@ -54,7 +54,7 @@ Separately, at least **113 officers** have been fired, arrested, or convicted fo
 | Under investigation | 12 |
 | No outcome reported | 88 |
 
-*Counts are independent per outcome (see note above); computed directly from flock-officer-misuse's published data file — see its `SCHEMA.md` for how outcomes are tagged and its scope/caveats. Regenerated daily, last refreshed 2026-12-25.*
+*Counts are independent per outcome (see note above); computed directly from flock-officer-misuse's published data file — see its `SCHEMA.md` for how outcomes are tagged and its scope/caveats. Regenerated daily, last refreshed 2026-12-26.*
 
 <!-- MALFEASANCE:END -->
 
