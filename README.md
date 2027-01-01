@@ -6,17 +6,17 @@ and officers fired, arrested, or convicted for misusing the system.
 
 <!-- STATS:START -->
 
-To date, **324 municipalities** have deflocked. **303** of those (94%) have deflocked YTD and **324** of those (100%) have happened since the start of 2025. At least **25,522,722 (~25.52M) people** live in a deflocked municipality (based on the **323** of those matched to Census population data). 
+To date, **324 municipalities** have deflocked.  and **324** of those (100%) have happened since the start of 2025. At least **25,522,722 (~25.52M) people** live in a deflocked municipality (based on the **323** of those matched to Census population data). 
 At least **35 civil lawsuits** have been filed alleging mistaken-identity stops or other civil-rights violations tied to Flock's ALPR network, **27** of them since the start of 2025. **6** have settled, totaling **$2,229,500 (~$2.23M)** in publicly reported, actually-paid settlements (amount confirmed for 5 of those 6). 
 Separately, at least **113 officers** have been fired, arrested, or convicted for misusing Flock or similar ALPR access (76 fired, 49 arrested, 1 convicted — some overlap, e.g. fired *and* arrested), including **16** in the last 90 days.
 
 | Metric | Count |
 |---|---|
 | Municipalities deflocked (total) | 324 |
-| ...deflocked YTD | 303 |
+| ...deflocked YTD | 0 |
 | ...since start of 2025 | 324 |
-| ...in December so far | 9 |
-| ...in November | 22 |
+| ...in January so far | 0 |
+| ...in December | 9 |
 | ...matched to Census population data | 323 of 324 |
 | People living in deflocked municipalities | 25,522,722 (~25.52M) |
 | Civil lawsuits tracked (total) | 35 |
@@ -26,7 +26,7 @@ Separately, at least **113 officers** have been fired, arrested, or convicted fo
 | Officers fired/arrested/convicted (total) | 113 |
 | ...in the last 90 days | 16 |
 
-*Figures are computed directly from each tracker's published data file (links below) — news-sourced, not exhaustive court/police-record pulls; see each repo's `SCHEMA.md` for scope and caveats. Regenerated daily, last refreshed 2026-12-31.*
+*Figures are computed directly from each tracker's published data file (links below) — news-sourced, not exhaustive court/police-record pulls; see each repo's `SCHEMA.md` for scope and caveats. Regenerated daily, last refreshed 2027-01-01.*
 
 <!-- STATS:END -->
 
@@ -54,7 +54,7 @@ Separately, at least **113 officers** have been fired, arrested, or convicted fo
 | Under investigation | 12 |
 | No outcome reported | 88 |
 
-*Counts are independent per outcome (see note above); computed directly from flock-officer-misuse's published data file — see its `SCHEMA.md` for how outcomes are tagged and its scope/caveats. Regenerated daily, last refreshed 2026-12-31.*
+*Counts are independent per outcome (see note above); computed directly from flock-officer-misuse's published data file — see its `SCHEMA.md` for how outcomes are tagged and its scope/caveats. Regenerated daily, last refreshed 2027-01-01.*
 
 <!-- MALFEASANCE:END -->
 
